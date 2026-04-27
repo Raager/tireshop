@@ -1,0 +1,350 @@
+.admin-header {
+  margin-bottom: 28px;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 2px solid var(--gray-300);
+  margin-bottom: 28px;
+}
+
+.admin-tab {
+  padding: 10px 22px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  border: none;
+  background: transparent;
+  color: var(--gray-500);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.admin-tab:hover {
+  color: var(--gray-900);
+}
+
+.admin-tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.admin-section {}
+
+.admin-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.admin-section-count {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* ---- Table ---- */
+.admin-table-wrap {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.admin-table thead {
+  background: var(--black);
+  color: var(--white);
+}
+
+.admin-table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.admin-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--gray-100);
+  vertical-align: middle;
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-table tbody tr:hover td {
+  background: var(--gray-100);
+}
+
+.admin-tire-img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--gray-100);
+}
+
+.admin-tire-brand {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent);
+}
+
+.admin-tire-model {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.admin-tire-size {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.admin-tire-price {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.stock-edit-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stock-input {
+  width: 70px;
+  padding: 6px 8px;
+  border: 2px solid var(--gray-300);
+  border-radius: var(--radius);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  transition: border-color var(--transition);
+}
+
+.stock-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.admin-row-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* ---- Orders ---- */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.order-row {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.order-row-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+
+.order-row-header:hover {
+  background: var(--gray-100);
+}
+
+.order-row-id {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--gray-500);
+  min-width: 48px;
+}
+
+.order-row-customer {
+  flex: 1;
+  min-width: 0;
+}
+
+.order-customer-name {
+  font-weight: 700;
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.order-customer-email {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.order-row-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  min-width: 80px;
+}
+
+.order-items-count {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+.order-total {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--black);
+}
+
+.order-row-status {
+  min-width: 130px;
+}
+
+.status-select {
+  padding: 6px 10px;
+  border: 2px solid var(--gray-300);
+  border-radius: var(--radius);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  background: var(--white);
+  width: 100%;
+  transition: border-color var(--transition);
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.order-expand-icon {
+  font-size: 11px;
+  color: var(--gray-500);
+  min-width: 16px;
+}
+
+.order-row-details {
+  border-top: 2px solid var(--gray-100);
+  padding: 16px 18px;
+  background: var(--gray-100);
+}
+
+.order-detail-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--gray-700);
+  margin-bottom: 14px;
+}
+
+.detail-label {
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.order-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.order-items-table th,
+.order-items-table td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.order-items-table th {
+  background: var(--gray-800);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.order-items-table tfoot td {
+  border-top: 2px solid var(--gray-300);
+  border-bottom: none;
+  font-weight: 700;
+}
+
+.order-total-label {
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-500);
+}
+
+.order-total-amount {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--black);
+}
+
+@media (max-width: 768px) {
+  .order-row-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .order-row-status {
+    min-width: 100%;
+  }
+
+  .admin-table {
+    font-size: 12px;
+  }
+}

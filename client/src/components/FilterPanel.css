@@ -1,0 +1,126 @@
+.filter-panel {
+  width: 240px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  align-self: start;
+  position: sticky;
+  top: 84px;
+}
+
+.filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: var(--black);
+  color: var(--white);
+}
+
+.filter-title {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.filter-reset-btn {
+  background: transparent;
+  border: none;
+  color: var(--accent-light);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 0;
+  text-decoration: underline;
+}
+
+.filter-reset-btn:hover {
+  color: var(--white);
+}
+
+.filter-section {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gray-100);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-section:last-child {
+  border-bottom: none;
+}
+
+.filter-season-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.season-btn {
+  padding: 8px 12px;
+  background: var(--gray-100);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-700);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.season-btn:hover {
+  background: var(--gray-300);
+  color: var(--black);
+}
+
+.season-btn.active {
+  background: var(--accent);
+  color: var(--white);
+  border-color: var(--accent);
+}
+
+.price-range-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price-range-inputs .form-control {
+  flex: 1;
+  min-width: 0;
+}
+
+.price-range-sep {
+  color: var(--gray-500);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .filter-panel {
+    width: 100%;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .filter-header {
+    width: 100%;
+    flex-shrink: 0;
+  }
+
+  .filter-section {
+    flex: 1 1 160px;
+    border-right: 1px solid var(--gray-100);
+    border-bottom: none;
+    min-width: 140px;
+  }
+}

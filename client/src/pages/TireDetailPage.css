@@ -1,0 +1,211 @@
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  font-size: 13px;
+  color: var(--gray-500);
+  flex-wrap: wrap;
+}
+
+.breadcrumb a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.tire-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.tire-detail-image-col {
+  position: sticky;
+  top: 84px;
+}
+
+.tire-detail-image-wrap {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+.tire-detail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tire-detail-out-of-stock {
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 13, 13, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--white);
+}
+
+.tire-detail-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tire-detail-brand {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.tire-detail-model {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--black);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tire-detail-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tire-detail-price {
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--black);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  line-height: 1;
+}
+
+.tire-detail-price-each {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--gray-500);
+}
+
+.tire-detail-specs {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--gray-100);
+  font-size: 14px;
+}
+
+.spec-row:last-child {
+  border-bottom: none;
+}
+
+.spec-label {
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+.spec-value {
+  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--black);
+}
+
+.detail-section-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-700);
+  margin-bottom: 8px;
+}
+
+.tire-detail-description p {
+  font-size: 14px;
+  color: var(--gray-700);
+  line-height: 1.7;
+}
+
+.tire-detail-purchase {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  border: 2px solid var(--gray-100);
+}
+
+.purchase-qty-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.purchase-total {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--gray-700);
+}
+
+.purchase-total strong {
+  color: var(--black);
+  font-size: 22px;
+}
+
+.purchase-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.purchase-actions .btn {
+  flex: 1;
+  min-width: 160px;
+}
+
+@media (max-width: 768px) {
+  .tire-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .tire-detail-image-col {
+    position: static;
+  }
+
+  .tire-detail-model {
+    font-size: 28px;
+  }
+
+  .tire-detail-price {
+    font-size: 34px;
+  }
+}
